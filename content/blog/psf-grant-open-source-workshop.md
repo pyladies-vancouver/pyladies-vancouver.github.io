@@ -44,8 +44,7 @@ and our workshop is one of them.
 
 The grant means we can go ahead with the workshop, and planning is under way. We have
 started getting in touch with mentors for the workshop, and the organizing team meets
-every week to work on it. The instructor, the start time, the schedule and registration
-are not confirmed yet. The plan is a hands-on day that takes you from "I've never
+regularly to work on it. The plan is a hands-on day that takes you from "I've never
 contributed before" to opening a real pull request, working together on a practice
 project.
 
