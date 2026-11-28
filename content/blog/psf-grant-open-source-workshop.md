@@ -1,7 +1,7 @@
 ---
 authors: ["mariatta"]
 title: "PyLadies Vancouver received 1,500 USD from the Python Software Foundation"
-date: 2026-11-26
+date: 2026-12-02
 description: "A 1,500 USD Python Software Foundation grant will fund our workshop for first-time open source contributors on Saturday, February 13, 2027."
 tags: ["python", "pyladies", "vancouver", "workshop", "open source", "psf"]
 image: img/psf-grant-open-source-workshop-banner.png
