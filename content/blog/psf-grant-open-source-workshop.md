@@ -1,7 +1,7 @@
 ---
 authors: ["mariatta"]
 title: "PyLadies Vancouver received 1,500 USD from the Python Software Foundation"
-date: 2026-12-02
+date: 2026-12-21
 description: "A 1,500 USD Python Software Foundation grant will fund our workshop for first-time open source contributors on Saturday, February 13, 2027."
 tags: ["python", "pyladies", "vancouver", "workshop", "open source", "psf"]
 image: img/psf-grant-open-source-workshop-banner.png
@@ -64,8 +64,9 @@ is on now, if you'd like to help it fund more community events.
 
 Organizing a Python event yourself? The PSF is
 [reopening the Grants Program](https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html)
-with two funding rounds a year. The next round takes applications from December 14, 2026 to
-January 4, 2027, for conferences and workshops happening between May 1 and September 30,
-2027.
+with two funding rounds a year. The
+[next funding round](https://pyfound.blogspot.com/2026/12/psf-grants-program-funding-round-2027-1.html)
+takes applications from December 14, 2026 to January 4, 2027, for conferences and workshops
+happening between May 1 and September 30, 2027.
 
 Thank you, Python Software Foundation, for your support!
