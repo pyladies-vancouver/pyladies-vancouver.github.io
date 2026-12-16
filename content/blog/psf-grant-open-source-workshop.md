@@ -36,8 +36,8 @@ the date in your own calendar app, or use the events feed from this site:
 
 The [PSF Grants Program](https://www.python.org/psf/grants/) funds Python conferences and
 workshops around the world. After pausing the program in 2025, the PSF held a funding
-round this year for events taking place between December 1, 2026 and April 30, 2027. That
-round [awarded 44 grants](https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html),
+round this year. That round
+[awarded 44 grants](https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html),
 and our workshop is one of them.
 
 ## Planning the workshop
@@ -56,6 +56,20 @@ hear about it when we do, subscribe to our [RSS feed](/index.xml) or follow us o
 [Mastodon](https://fosstodon.org/@pyladies_vancouver), or
 [Bluesky](https://bsky.app/profile/pyladiesvancouver.bsky.social).
 
+## Help us run the workshop
+
+We need more people to make this workshop happen, and we'd love your help:
+
+- **Mentors:** sit with attendees during the hands-on parts, answer questions, and help
+  them get unstuck on the way to their first pull request. If you have contributed to an
+  open source project before, you know enough to mentor.
+- **Speakers:** teach one of the sessions, such as Git and GitHub for contributors,
+  contributing documentation, packaging a Python project, or continuous integration.
+
+If you'd like to mentor or speak, or want to help in another way, email us at
+[vancouver@pyladies.com](mailto:vancouver@pyladies.com?subject=Helping%20at%20the%20open%20source%20workshop)
+and tell us what you'd like to do.
+
 ## Support the PSF
 
 Grants like this one are possible because people and companies support the PSF. Its
@@ -64,9 +78,8 @@ is on now, if you'd like to help it fund more community events.
 
 Organizing a Python event yourself? The PSF is
 [reopening the Grants Program](https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html)
-with two funding rounds a year. The
+with two funding rounds a year, and applications for the
 [next funding round](https://pyfound.blogspot.com/2026/12/psf-grants-program-funding-round-2027-1.html)
-takes applications from December 14, 2026 to January 4, 2027, for conferences and workshops
-happening between May 1 and September 30, 2027.
+are open until January 4, 2027.
 
 Thank you, Python Software Foundation, for your support!
