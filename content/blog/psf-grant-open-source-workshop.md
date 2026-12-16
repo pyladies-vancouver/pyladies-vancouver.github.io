@@ -36,7 +36,7 @@ the date in your own calendar app, or use the events feed from this site:
 
 The [PSF Grants Program](https://www.python.org/psf/grants/) funds Python conferences and
 workshops around the world. After pausing the program in 2025, the PSF held a funding
-round this year. That round
+round in 2026. That round
 [awarded 44 grants](https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html),
 and our workshop is one of them.
 
